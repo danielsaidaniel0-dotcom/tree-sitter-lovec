@@ -40,8 +40,7 @@ module.exports = grammar({
       field("return_type", $.type),
       $._newline,
       repeat(choice($._statement, $._newline)),
-      "end",
-      optional($._newline)
+      "end"
     ),
 
     parameter: $ => seq(
@@ -119,8 +118,7 @@ module.exports = grammar({
         $._newline,
         repeat(choice($._statement, $._newline))
       )),
-      "end",
-      optional($._newline)
+      "end"
     ),
 
     while_statement: $ => seq(
@@ -128,8 +126,7 @@ module.exports = grammar({
       $._expression,
       $._newline,
       repeat(choice($._statement, $._newline)),
-      "end",
-      optional($._newline)
+      "end"
     ),
 
     for_statement: $ => seq(
@@ -139,8 +136,7 @@ module.exports = grammar({
       field("iterable", $._expression),
       $._newline,
       repeat(choice($._statement, $._newline)),
-      "end",
-      optional($._newline)
+      "end"
     ),
 
     call_statement: $ => seq(
