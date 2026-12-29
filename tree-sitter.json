@@ -1,0 +1,22 @@
+{
+  "grammars": [
+    {
+      "name": "lovec",
+      "camelcase": "LoveC",
+      "scope": "source.lovec",
+      "path": ".",
+      "file-types": ["lc"],
+      "injection-regex": "^lovec$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for LoveC",
+    "authors": [
+      {
+        "name": "Sai Aung Ye Thway"
+      }
+    ]
+  }
+}

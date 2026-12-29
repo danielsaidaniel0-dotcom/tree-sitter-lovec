@@ -1,0 +1,13 @@
+{
+  "name": "tree-sitter-lovec",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the LoveC programming language",
+  "main": "bindings/node",
+  "license": "MIT",
+  "tree-sitter": [
+    {
+      "scope": "source.lovec",
+      "file-types": ["lc"]
+    }
+  ]
+}
