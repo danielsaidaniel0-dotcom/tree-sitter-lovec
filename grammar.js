@@ -36,8 +36,10 @@ module.exports = grammar({
       "(",
       optional(commaSep($.parameter)),
       ")",
-      "->",
-      field("return_type", $.type),
+      optional(seq(
+        "->",
+        field("return_type", $.type)
+      )),
       $._newline,
       repeat(choice($._statement, $._newline)),
       "end"
